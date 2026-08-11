@@ -1,5 +1,5 @@
 ---
-name: ai-model-training
+name: ai-model-training SKill
 description: Train, fine-tune, or evaluate language models, and design or debug LLM agents. Use for pretraining, SFT, LoRA/QLoRA, DPO/GRPO/RLVR, quantization, serving, eval harnesses, VRAM budgeting, and for agent loops, tool design, context engineering, RAG, and multi-agent systems. Triggers on "fine-tune", "train a model", "LoRA", "RLHF", "build an agent", "tool calling", "context window", "eval".
 ---
 
